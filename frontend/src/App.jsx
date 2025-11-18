@@ -13,7 +13,7 @@ const defaultFilters = {
 }
 
 const PAGE_SIZE = 6
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8888/api'
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://frontliner-assessement-sg83.vercel.app/api'
 
 function App() {
   const [companies, setCompanies] = useState([])
